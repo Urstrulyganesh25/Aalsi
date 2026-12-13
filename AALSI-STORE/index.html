@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f1e9" />
+    <meta
+      name="description"
+      content="AALSI — Wear it. Stick it. Make it yours."
+    />
+    <title>AALSI — Wear What Feels Like You</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Permanent+Marker&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      NEW DROP JUST LANDED <span>⚡</span> FREE SHIPPING ABOVE ₹999
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="AALSI home">
+        <img src="assets/aalsi-logo.jpeg" alt="AALSI logo" />
+      </a>
+      <button
+        class="mobile-menu"
+        id="mobileMenu"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" id="searchOpen" aria-label="Search">
+          <svg viewBox="0 0 24 24">
+            <circle cx="10.8" cy="10.8" r="7.2"></circle>
+            <path d="m16.2 16.2 5 5"></path>
+          </svg>
+        </button>
+        <button class="bag-button" id="cartOpen" aria-label="Open shopping bag">
+          <svg viewBox="0 0 28 28">
+            <path d="M4 9h20l1.5 15h-23z"></path>
+            <path d="M9 10V7a5 5 0 0 1 10 0v3"></path>
+          </svg>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">FOR LIMITED TIME ONLY</p>
+          <h1 class="hero-discount">50% <span>OFF</span></h1>
+          <div class="lime-swipe"></div>
+          <p class="hero-tagline">END OF YEAR SALE</p>
+          <a class="pill-button" href="#shop">SHOP T-SHIRTS <span>→</span></a>
+          <p class="hero-slogan">Hum Aalsi Hain. Tumhara Pata Nahi.</p>
+        </div>
+        <div class="hero-products" aria-label="Featured AALSI T-shirts">
+          <img
+            class="hero-shirt hero-shirt-dream"
+            src="assets/t-shirts/t4.jpg"
+            alt="Black graphic T-shirt"
+          />
+          <img
+            class="hero-shirt hero-shirt-star"
+            src="assets/t-shirts/t5.jpg"
+            alt="Dream Big graphic T-shirt"
+          />
+        </div>
+      </section>
+
+      <section class="store-highlights" aria-label="Store highlights">
+        <div>
+          <span class="highlight-mark" aria-hidden="true">✦</span>
+          <p><strong>FREE SHIPPING</strong><span>Above ₹999</span></p>
+        </div>
+        <div>
+          <span class="highlight-mark" aria-hidden="true">✳</span>
+          <p>
+            <strong>MAKE IT YOURS</strong>
+            ><span>Wear it. Stick it. Own it.</span>
+          </p>
+        </div>
+        <div>
+          <span class="highlight-mark" aria-hidden="true">✓</span>
+          <p>
+            <strong>DEMO CHECKOUT</strong><span>No real payment collected</span>
+          </p>
+        </div>
+      </section>
+
+      <section class="section categories-section" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">FIND YOUR THING</p>
+            <h2>SHOP BY CATEGORY</h2>
+          </div>
+          <a href="#products" class="text-link">EXPLORE ALL <span>→</span></a>
+        </div>
+        <div class="category-grid">
+          <button
+            class="category-card"
+            data-category="t-shirts"
+            aria-pressed="false"
+          >
+            <img src="assets/images/category-tees.jpg" alt="" />
+            <span>T-SHIRTS</span>
+          </button>
+          <button
+            class="category-card"
+            data-category="patches"
+            aria-pressed="false"
+          >
+            <img src="assets/images/category-patches.jpg" alt="" />
+            <span>PATCHES</span>
+          </button>
+          <button
+            class="category-card"
+            data-category="stickers"
+            aria-pressed="false"
+          >
+            <img src="assets/images/category-stickers.jpg" alt="" />
+            <span>STICKERS</span>
+          </button>
+          <button
+            class="category-card"
+            data-category="iron-on"
+            aria-pressed="false"
+          >
+            <img src="assets/images/category-ironon.jpg" alt="" />
+            <span>IRON-ON</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="section products-section" id="products">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">FRESH FROM THE DROP</p>
+            <h2>THE COLLECTION</h2>
+          </div>
+          <button class="text-link" id="showAll">
+            VIEW ALL <span>→</span>
+          </button>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+        <p class="empty-products" id="emptyProducts" hidden>
+          Demo products are not available in this category yet.
+          <button type="button" id="emptyProductsShowAll">
+            VIEW ALL PRODUCTS →
+          </button>
+        </p>
+        <p class="demo-note">
+          Demo product names, prices and images. Replace with final inventory
+          before launch.
+        </p>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="about-copy reveal">
+          <p class="eyebrow">A LITTLE ABOUT US</p>
+          <h2>WEAR WHAT<br />FEELS LIKE YOU.</h2>
+          <p>
+            We’re a Gen-Z brand for dreamers, creators and rule-breakers. Our
+            designs are made to express your vibe — on your tees, your bags,
+            your world.
+          </p>
+          <a href="#contact" class="pill-button small"
+            >GET TO KNOW US <span>→</span></a
+          >
+        </div>
+        <div class="about-image">
+          <img
+            src="assets/images/about-friends.jpg"
+            alt="Friends wearing expressive streetwear"
+          /><span class="about-mark">AALSI<br />CLUB</span>
+        </div>
+      </section>
+
+      <section class="section community-section">
+        <div class="section-heading community-heading">
+          <div>
+            <p class="eyebrow">YOUR VIBE, YOUR RULES</p>
+            <h2>THE STYLE DOESN’T STOP HERE.</h2>
+          </div>
+          <a class="text-link" href="#contact"
+            >FOLLOW THE COMMUNITY <span>↗</span></a
+          >
+        </div>
+        <div class="gallery-grid">
+          <img src="assets/stickers/l1.jpg" alt="Graphic streetwear tee" />
+          <img
+            src="assets/t-shirts/tl.jpg"
+            alt="Model wearing a graphic AALSI T-shirt"
+          />
+          <img src="assetS/stickers/s2.jpg" alt="Streetwear look" />
+          <img
+            src="assets/images/gallery-jacket.jpg"
+            alt="Patch decorated jacket"
+          />
+          <img
+            src="assets/stickers/Laidback Vans Sticker.jpg"
+            alt="Streetwear shoes"
+          />
+          <img src="assets/stickers/l1.jpg" alt="Skate inspired style" />
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img src="assets/aalsi-logo.jpeg" alt="AALSI logo" />
+          <p>Hum Aalsi Hain.<br />Tumhara Pata Nahi.</p>
+        </div>
+        <form class="newsletter" id="newsletterForm">
+          <label for="email">DON’T MISS THE NEXT DROP.</label>
+          <div class="newsletter-control">
+            <input
+              id="email"
+              type="email"
+              placeholder="Your email address"
+              required
+            /><button type="submit">SUBSCRIBE</button>
+          </div>
+          <small>Prototype only - no email is stored.</small>
+        </form>
+        <div class="footer-links">
+          <div>
+            <b>Shop</b><a href="#shop">T-Shirts</a><a href="#shop">Patches</a
+            ><a href="#shop">Stickers</a><a href="#shop">Iron-On</a>
+          </div>
+          <div>
+            <b>Explore</b><a href="#about">Our Story</a
+            ><a href="#contact">Contact</a>
+          </div>
+          <div>
+            <b>Follow Us</b><a href="#contact">Instagram ↗</a
+            ><a href="#contact">YouTube ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 AALSI. All rights reserved.</span>
+        <div>
+          <a href="#contact">Privacy Policy</a><a href="#contact">Terms</a
+          ><a href="#contact">Shipping & Returns</a>
+        </div>
+        <span class="footer-squiggle">〰</span>
+      </div>
+    </footer>
+
+    <div class="overlay" id="overlay"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag">
+      <div class="drawer-head">
+        <div>
+          <p class="eyebrow">YOUR PICKS</p>
+          <h2>YOUR BAG <span id="drawerCount">(0)</span></h2>
+        </div>
+        <button class="close-button" id="cartClose" aria-label="Close cart">
+          ×
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <div class="empty-cart">
+          Your bag is looking empty.<br /><a href="#shop" id="startShopping"
+            >Find your thing →</a
+          >
+        </div>
+      </div>
+      <div class="cart-bottom">
+        <div class="subtotal">
+          <span>Subtotal</span><strong id="subtotal">₹0</strong>
+        </div>
+        <p class="shipping-hint">
+          Shipping and final details can be confirmed at checkout.
+        </p>
+        <button class="checkout-button" id="checkoutOpen" disabled>
+          CONTINUE TO CHECKOUT →</button
+        ><small>Demo checkout. No real payment will be collected.</small>
+      </div>
+    </aside>
+
+    <section class="modal" id="searchModal" aria-label="Search products">
+      <button class="close-button modal-close" data-close="searchModal">
+        ×
+      </button>
+      <p class="eyebrow">FIND YOUR THING</p>
+      <h2>SEARCH AALSI</h2>
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="Try tees, patches, stickers..."
+      />
+      <div class="search-results" id="searchResults"></div>
+    </section>
+
+    <section
+      class="modal product-modal"
+      id="productModal"
+      aria-label="Product details"
+    >
+      <button class="close-button modal-close" data-close="productModal">
+        ×
+      </button>
+      <div id="productDetailContent"></div>
+    </section>
+
+    <section
+      class="modal checkout-modal"
+      id="checkoutModal"
+      aria-label="Demo checkout"
+    >
+      <button class="close-button modal-close" data-close="checkoutModal">
+        ×
+      </button>
+      <p class="eyebrow">ALMOST YOURS</p>
+      <h2>DEMO CHECKOUT</h2>
+      <p class="checkout-intro">
+        This is a front-end demonstration. No payment or real order will be
+        processed.
+      </p>
+      <form id="checkoutForm" class="checkout-form">
+        <label
+          >Full name<input name="name" required placeholder="Your name"
+        /></label>
+        <label
+          >Email address<input
+            name="email"
+            type="email"
+            required
+            placeholder="you@example.com"
+        /></label>
+        <label
+          >Delivery address<textarea
+            name="address"
+            rows="3"
+            required
+            placeholder="House, street, city, PIN code"
+          ></textarea>
+        </label>
+        <label
+          >Payment method<select name="payment">
+            <option>Cash on delivery (demo)</option>
+            <option>Online payment (not active)</option>
+          </select></label
+        >
+        <div class="checkout-total">
+          <span>Demo total</span><strong id="checkoutTotal">₹0</strong>
+        </div>
+        <button class="checkout-button" type="submit">
+          PLACE DEMO ORDER →
+        </button>
+      </form>
+    </section>
+
+    <section class="modal success-modal" id="successModal">
+      <div class="success-icon">✓</div>
+      <p class="eyebrow">THAT’S A WRAP</p>
+      <h2>ORDER PREVIEW<br />COMPLETE!</h2>
+      <p>
+        Your demo order has been completed on this device. No real order was
+        sent.
+      </p>
+      <button class="pill-button" id="continueShopping">BACK TO AALSI →</button>
+    </section>
+
+    <div class="toast" id="toast" role="status"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
